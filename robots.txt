@@ -1,7 +1,0 @@
-# robots.txt for https://www.anchormarine.net/
-
-# delete or modify this file to allow search engine indexing
-
-User-agent: *
-
-Disallow: /
