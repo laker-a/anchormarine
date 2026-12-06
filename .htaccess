@@ -1,5 +1,8 @@
 RewriteEngine On
 
+# Exclude the webmail subdomain
+RewriteCond %{HTTP_HOST} !^webmail\.anchormarine\.net$ [NC]
+
 # Exclude the homepage itself and existing static assets (CSS, JS, images, fonts) so the site renders properly
 RewriteCond %{REQUEST_URI} !^/$
 RewriteCond %{REQUEST_URI} !^/index\.(html|php)$ [NC]
