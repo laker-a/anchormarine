@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Exclude the homepage itself and existing static assets (CSS, JS, images, fonts) so the site renders properly
+RewriteCond %{REQUEST_URI} !^/$
+RewriteCond %{REQUEST_URI} !^/index\.(html|php)$ [NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Redirect all other pages to the homepage with a 301 permanent redirect
+RewriteRule ^(.*)$ https://anchormarine.net/ [R=301,L]
